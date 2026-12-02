@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | The Backyard Cafe & Restaurant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                The Backyard<span>.</span>
+                <small>CAFE & RESTAURANT</small>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Our Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reservation.html">Reservations</a></li>
+                <li><a href="contact.html"
+                       aria-current="page">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Page Heading -->
+        <section class="reservation-section">
+            <p class="subtitle">WE WOULD LOVE TO HEAR FROM YOU</p>
+            <h1>Contact Us</h1>
+            <p>Have a question? Get in touch with our team.</p>
+        </section>
+
+        <!-- Contact Information -->
+        <section class="contact-section container">
+
+            <div class="section-heading">
+                <p class="subtitle">GET IN TOUCH</p>
+                <h2>We Are Here for You</h2>
+                <p>Contact us for enquiries and further information.</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-info">
+
+                    <h2>Contact Information</h2>
+
+                    <div class="contact-item">
+                        <h3>Our Address</h3>
+                        <p>NEPAL.</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Phone Number</h3>
+                        <p>123 456 7890</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Email Address</h3>
+                        <p>thebackyardcafe@gmail.com</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Opening Hours</h3>
+                        <p>Monday – Friday: 9:00 AM – 9:00 PM</p>
+                        <p>Saturday – Sunday: 10:00 AM – 10:00 PM</p>
+                    </div>
+
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+
+                    <h2>Send Us a Message</h2>
+
+                    <form id="contactForm" novalidate>
+
+                        <div class="form-group">
+                            <label for="contactName">Full Name *</label>
+                            <input type="text"
+                                   id="contactName"
+                                   name="contactName"
+                                   placeholder="Enter your name"
+                                   required>
+                            <small class="error-message"
+                                   id="contactNameError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input type="email"
+                                   id="contactEmail"
+                                   name="contactEmail"
+                                   placeholder="Enter your email"
+                                   required>
+                            <small class="error-message"
+                                   id="contactEmailError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <input type="text"
+                                   id="contactSubject"
+                                   name="contactSubject"
+                                   placeholder="Enter subject"
+                                   required>
+                            <small class="error-message"
+                                   id="contactSubjectError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Your Message *</label>
+                            <textarea id="contactMessage"
+                                      name="contactMessage"
+                                      rows="5"
+                                      placeholder="Write your message here"
+                                      required></textarea>
+                            <small class="error-message"
+                                   id="contactMessageError"></small>
+                        </div>
+
+                        <button type="submit" class="btn">
+                            Send Message
+                        </button>
+
+                        <p id="contactFormMessage"
+                           class="form-message"
+                           role="status"
+                           aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+                <h2>The Backyard.</h2>
+                <p>Cafe & Restaurant</p>
+                <p>Good food. Fresh moments. Beautiful spaces.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div>
+                <h3>Get in Touch</h3>
+                <p>Email: thebackyardcafe@gmail.com</p>
+                <p>Phone: 123 456 7890</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2026 The Backyard Cafe & Restaurant.</p>
+        </div>
+
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+
+</body>
+</html>

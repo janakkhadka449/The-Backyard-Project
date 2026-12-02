@@ -1,0 +1,81 @@
+
+# The Backyard Cafe & Restaurant
+
+## 1. Project Introduction
+
+The Backyard Cafe & Restaurant is a responsive
+multi-page restaurant website developed as part of
+our Client-Side Development coursework.
+
+The website aims to showcase the restaurant, its
+food menu, atmosphere and reservation services.
+
+## 2. Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- jQuery
+- Visual Studio Code
+- Git and GitHub
+
+## 3. Website Pages
+
+- Home
+- About Us
+- Our Menu
+- Gallery
+- Reservations
+- Contact Us
+
+## 4. Main Features
+
+- Responsive navigation menu
+- Restaurant information
+- Food menu and gallery
+- Interactive JavaScript features
+- Reservation form
+- Client-side form validation
+- Browser storage using localStorage
+
+## 5. Group Members and Responsibilities
+
+Member 1:
+Name: Janak Khadka
+Responsibilities: 1. Developed the home page (index.html).
+                  2. Developed the about page (about.html).
+                  3. Worked on the shared website navigation and folder.
+                  4. Contributed to the overall CSS design and styling.
+
+
+Member 2:
+Name: Rolina Budhathoki
+Responsibilities: 1. Developed the menu page (Menu.html).
+                  2. Developed the gallery page (Gallery.html).
+                  3. Implemented menu filtering using JavaScript and jQuery.
+                  4. Added gallery image interactions.
+
+Member 3:
+Name: Bodhraj Aryal
+Responsibilities: 1. Developed the Reservation page (reservation.html).
+                  2. Developed the Contact page (contact.html).
+                  3. Implemented form validation.
+                  4. Worked on storing reservation information using localStorage.
+
+## 6. Installation and Usage
+
+1. Download or clone the project.
+2. Open the project folder in Visual Studio Code.
+3. Open index.html using Live Server.
+4. Navigate through the website.
+
+## 7. Group project GitHub Repository
+
+GitHub Link: https://github.com/janakkhadka449/The-Backyard-Project.git
+
+all group members can access the shared project repository.
+
+## 8. Acknowledgements
+
+External resources, images and libraries used
+in the project will be acknowledged here.

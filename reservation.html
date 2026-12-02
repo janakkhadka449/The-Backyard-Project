@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reservations | The Backyard Café & Restaurant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                The Backyard<span>.</span>
+                <small>CAFÉ & RESTAURANT</small>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Our Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reservation.html"
+                       aria-current="page">Reservations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Heading -->
+        <section class="reservation-section">
+            <p class="subtitle">BOOK YOUR EXPERIENCE</p>
+            <h1>Reserve a Table</h1>
+            <p>We look forward to welcoming you.</p>
+        </section>
+
+        <!-- Reservation Form -->
+        <section class="booking-section container">
+
+            <div class="section-heading">
+                <p class="subtitle">PLAN YOUR VISIT</p>
+                <h2>Make a Reservation</h2>
+                <p>Please complete the form below.</p>
+            </div>
+
+            <form id="reservationForm" class="booking-form" novalidate>
+
+                <div class="form-group">
+                    <label for="customerName">Full Name *</label>
+                    <input type="text"
+                           id="customerName"
+                           name="customerName"
+                           placeholder="Enter your full name"
+                           required>
+                    <small class="error-message" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerEmail">Email Address *</label>
+                    <input type="email"
+                           id="customerEmail"
+                           name="customerEmail"
+                           placeholder="Enter your email"
+                           required>
+                    <small class="error-message" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerPhone">Phone Number *</label>
+                    <input type="tel"
+                           id="customerPhone"
+                           name="customerPhone"
+                           placeholder="Enter your phone number"
+                           required>
+                    <small class="error-message" id="phoneError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingDate">Reservation Date *</label>
+                    <input type="date"
+                           id="bookingDate"
+                           name="bookingDate"
+                           required>
+                    <small class="error-message" id="dateError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingTime">Reservation Time *</label>
+                    <select id="bookingTime" name="bookingTime" required>
+                        <option value="">Select a time</option>
+                        <option value="12:00">12:00 PM</option>
+                        <option value="13:00">1:00 PM</option>
+                        <option value="14:00">2:00 PM</option>
+                        <option value="17:00">5:00 PM</option>
+                        <option value="18:00">6:00 PM</option>
+                        <option value="19:00">7:00 PM</option>
+                        <option value="20:00">8:00 PM</option>
+                    </select>
+                    <small class="error-message" id="timeError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="guestCount">Number of Guests *</label>
+                    <select id="guestCount" name="guestCount" required>
+                        <option value="">Select guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6 Guests</option>
+                    </select>
+                    <small class="error-message" id="guestError"></small>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="specialRequests">
+                        Special Requests (Optional)
+                    </label>
+                    <textarea id="specialRequests"
+                              name="specialRequests"
+                              rows="4"
+                              placeholder="Any additional requests?"></textarea>
+                </div>
+
+                <div class="form-group full-width">
+
+                    <button type="submit" class="btn">
+                        Submit Reservation
+                    </button>
+
+                    <p id="formMessage"
+                       class="form-message"
+                       role="status"
+                       aria-live="polite"></p>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+                <h2>The Backyard.</h2>
+                <p>Café & Restaurant</p>
+                <p>Good food. Fresh moments. Beautiful spaces.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div>
+                <h3>Get in Touch</h3>
+                <p>Email: thebackyardcafe@gmail.com</p>
+                <p>Phone: 123 456 7890</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2026 The Backyard Cafe & Restaurant.</p>
+        </div>
+
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/validation.js"></script>
+
+</body>
+</html>

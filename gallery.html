@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | The Backyard Cafe & Restaurant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                The Backyard<span>.</span>
+                <small>CAFE & RESTAURANT</small>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Our Menu</a></li>
+                <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+                <li><a href="reservation.html">Reservations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Gallery Heading -->
+        <section class="reservation-section">
+            <p class="subtitle">A LOOK INSIDE</p>
+            <h1>Our Gallery</h1>
+            <p>Discover the food, people and atmosphere of our café.</p>
+        </section>
+
+        <!-- Gallery -->
+        <section class="gallery-section container">
+
+            <div class="section-heading">
+                <p class="subtitle">CAPTURED MOMENTS</p>
+                <h2>Life at The Backyard</h2>
+                <p>Click on any photograph to see it larger.</p>
+            </div>
+
+            <div class="gallery-grid">
+
+                <button class="gallery-image"
+                        type="button"
+                        data-image="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400"
+                        data-alt="Beautiful restaurant dining area">
+                    <img
+                        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700"
+                        alt="Beautiful restaurant dining area">
+                </button>
+
+                <button class="gallery-image"
+                        type="button"
+                        data-image="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=1400"
+                        data-alt="Freshly prepared food">
+                    <img
+                        src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=700"
+                        alt="Freshly prepared food">
+                </button>
+
+                <button class="gallery-image"
+                        type="button"
+                        data-image="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1400"
+                        data-alt="Freshly brewed coffee">
+                    <img
+                        src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700"
+                        alt="Freshly brewed coffee">
+                </button>
+
+                <button class="gallery-image"
+                        type="button"
+                        data-image="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400"
+                        data-alt="Restaurant table setting">
+                    <img
+                        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700"
+                        alt="Restaurant table setting">
+                </button>
+
+                <button class="gallery-image"
+                        type="button"
+                        data-image="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1400"
+                        data-alt="Chocolate cake dessert">
+                    <img
+                        src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+                        alt="Chocolate cake dessert">
+                </button>
+
+                <button class="gallery-image"
+                        type="button"
+                        data-image="https://images.unsplash.com/photo-1547592180-85f173990554?w=1400"
+                        data-alt="Fresh garden salad">
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                        alt="Fresh garden salad">
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Lightbox -->
+        <div class="lightbox"
+             id="lightbox"
+             role="dialog"
+             aria-modal="true"
+             aria-label="Enlarged gallery image"
+             aria-hidden="true"
+             hidden>
+
+            <button class="lightbox-close"
+                    id="lightboxClose"
+                    type="button"
+                    aria-label="Close enlarged image">
+                &times;
+            </button>
+
+            <img id="lightboxImage" src="" alt="">
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+                <h2>The Backyard.</h2>
+                <p>Cafe & Restaurant</p>
+                <p>Good food. Fresh moments. Beautiful spaces.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Get in Touch</h3>
+                <p>Email: thebackyardcafe@gmail.com</p>
+                <p>Phone: 123 456 7890</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2026 The Backyard Cafe & Restaurant.</p>
+        </div>
+
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+
+</body>
+</html>

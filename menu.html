@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Menu | The Backyard Cafe & Restaurant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                The Backyard<span>.</span>
+                <small>CAFÉ & RESTAURANT</small>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html" aria-current="page">Our Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reservation.html">Reservations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Menu Heading -->
+        <section class="reservation-section">
+            <p class="subtitle">FRESHLY PREPARED</p>
+            <h1>Explore Our Menu</h1>
+            <p>Discover delicious food and refreshing drinks.</p>
+        </section>
+
+        <!-- Menu Categories -->
+        <section class="full-menu container">
+
+            <div class="section-heading">
+                <p class="subtitle">MADE WITH LOVE</p>
+                <h2>Something Delicious for Everyone</h2>
+                <p>Choose a category to explore our selection.</p>
+            </div>
+
+            <div class="filter-buttons" aria-label="Filter menu items">
+
+                <button class="filter-btn active"
+                        data-filter="all"
+                        aria-pressed="true">
+                    All
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="food"
+                        aria-pressed="false">
+                    Food
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="dessert"
+                        aria-pressed="false">
+                    Desserts
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="drinks"
+                        aria-pressed="false">
+                    Drinks
+                </button>
+
+            </div>
+
+            <!-- Menu Items -->
+            <div class="menu-grid full-menu-grid" aria-live="polite">
+
+                <article class="menu-card menu-item" data-category="food">
+                    <img
+                        src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=700"
+                        alt="Freshly prepared pasta dish">
+
+                    <div class="card-content">
+                        <h3>Garden Fresh Pasta</h3>
+                        <p>A delicious pasta dish with fresh ingredients.</p>
+                        <span class="price">£12.50</span>
+                    <button
+                        class="add-to-basket"
+                        data-name="Garden Fresh Pasta"
+                        data-price="12.50">
+                        Add to order
+                    </button>
+                    </div>
+                </article>
+
+                <article class="menu-card menu-item" data-category="food">
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                        alt="Fresh garden salad">
+
+                    <div class="card-content">
+                        <h3>Garden Salad</h3>
+                        <p>A refreshing salad with seasonal ingredients.</p>
+                        <span class="price">£9.50</span>
+                    <button
+                        class="add-to-basket"
+                        data-name="Garden Salad"
+                        data-price="9.50">
+                        Add to order
+                    </button>
+                    </div>
+                </article>
+
+                <article class="menu-card menu-item" data-category="food">
+                    <img
+                        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
+                        alt="Burger served with fresh ingredients">
+
+                    <div class="card-content">
+                        <h3>Classic Backyard Burger</h3>
+                        <p>A classic burger served with fresh ingredients.</p>
+                        <span class="price">£13.00</span>
+                    <button
+                        class="add-to-basket"
+                        data-name="Classic Backyard Burger"
+                        data-price="13.00">
+                        Add to order
+                    </button>
+                    </div>
+                </article>
+
+                <article class="menu-card menu-item" data-category="dessert">
+                    <img
+                        src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+                        alt="Chocolate cake dessert">
+
+                    <div class="card-content">
+                        <h3>Chocolate Cake</h3>
+                        <p>A rich chocolate dessert for a sweet finish.</p>
+                        <span class="price">£6.00</span>
+                    <button
+                        class="add-to-basket"
+                        data-name="Chocolate Cake"
+                        data-price="6.00">
+                        Add to order
+                    </button>
+                    </div>
+                </article>
+
+                <article class="menu-card menu-item" data-category="dessert">
+                    <img
+                        src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700"
+                        alt="Ice cream dessert">
+
+                    <div class="card-content">
+                        <h3>Ice Cream Delight</h3>
+                        <p>A refreshing sweet treat.</p>
+                        <span class="price">£5.00</span>
+                    <button
+                        class="add-to-basket"
+                        data-name="Ice Cream Delight"
+                        data-price="5.00">
+                        Add to order
+                    </button>
+                    </div>
+                </article>
+
+                <article class="menu-card menu-item" data-category="drinks">
+                    <img
+                        src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700"
+                        alt="Freshly brewed coffee">
+
+                    <div class="card-content">
+                        <h3>Fresh Coffee</h3>
+                        <p>Freshly brewed coffee served warm.</p>
+                        <span class="price">£3.50</span>
+                    <button
+                        class="add-to-basket"
+                        data-name="Fresh Coffee"
+                        data-price="3.50">
+                        Add to order
+                    </button>
+                    </div>
+                </article>
+
+                <article class="menu-card menu-item" data-category="drinks">
+                    <img
+                        src="https://images.unsplash.com/photo-1560526860-1f0e56046c85?w=700"
+                        alt="Refreshing fruit drink">
+
+                    <div class="card-content">
+                        <h3>Fresh Fruit Cooler</h3>
+                        <p>A refreshing fruit drink.</p>
+                        <span class="price">£4.00</span>
+                    <button
+                        class="add-to-basket"
+                        data-name="Fresh Fruit Cooler"
+                        data-price="4.00">
+                        Add to order
+                    </button>
+                    </div>
+                </article>
+
+                <article class="menu-card menu-item" data-category="drinks">
+                    <img
+                        src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=700"
+                        alt="Cup of tea">
+
+                    <div class="card-content">
+                        <h3>Fresh Tea</h3>
+                        <p>A comforting cup of freshly prepared tea.</p>
+                        <span class="price">£2.80</span>
+                        <button
+                        class="add-to-basket"
+                        data-name="Fresh Tea"
+                        data-price="2.80">
+                        Add to order
+                        </button>
+                     </div>
+                </article>
+
+            </div>
+            
+        </section>
+
+<section class="checkout-section" id="checkout">
+
+    <h2>Complete Your Order</h2>
+
+    <p>Please enter your details to submit your order.</p>
+
+    <form id="checkout-form">
+
+        <div class="form-group">
+            <label for="customer-name">Full Name</label>
+            <input
+                type="text"
+                id="customer-name"
+                required
+                placeholder="Enter your name">
+        </div>
+
+        <div class="form-group">
+            <label for="customer-email">Email Address</label>
+            <input
+                type="email"
+                id="customer-email"
+                required
+                placeholder="Enter your email">
+        </div>
+
+        <div class="form-group">
+            <label for="customer-phone">Phone Number</label>
+            <input
+                type="tel"
+                id="customer-phone"
+                required
+                placeholder="Enter your phone number">
+        </div>
+
+        <div class="form-group">
+            <label for="order-notes">Special Instructions</label>
+            <textarea
+                id="order-notes"
+                placeholder="Any special requests?"></textarea>
+        </div>
+
+        <button type="submit" class="checkout-button">
+            Submit Order
+        </button>
+
+        <p id="order-message" role="status"></p>
+
+    </form>
+
+</section>
+
+        <section class="basket-section" id="basket">
+
+    <h2>Your Shopping Basket</h2>
+
+    <p>Items in basket: <span id="basket-count">0</span></p>
+
+    <div id="basket-items">
+        Your basket is empty.
+    </div>
+
+    <h3>Total: <span id="basket-total">£0.00</span></h3>
+
+</section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+                <h2>The Backyard.</h2>
+                <p>Cafe & Restaurant</p>
+                <p>Good food. Fresh moments. Beautiful spaces.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Get in Touch</h3>
+                <p>Email: thebackyardcafe@gmail.com</p>
+                <p>Phone: 123 456 7890</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2026 The Backyard Cafe & Restaurant.</p>
+        </div>
+
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/basket.js"></script>
+    <script src="js/checkout.js"></script>
+
+</body>
+</html>
